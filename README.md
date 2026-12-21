@@ -8,8 +8,8 @@
 
 | Artifact | Format | Scope & Contents |
 | :--- | :---: | :--- |
-| **`The_WNASE_-_The_Canonical_Logical_Data_Model._Version_0.1_21.12.xlsx`** | Excel (`.xlsx`) | **4-sheet canonical specification:**<br>1. `The List of Tables in the Data Model & Schema` (**32 tables**)<br>2. `The Data Model` (**168 attributes**, PK/FK/XOR/Self-FK rules & DDL notes)<br>3. `The Directories and Enumerators` (**22 lookup directories**, **90 enum codes**)<br>4. `The Gateway Release Matrix` (**10 deterministic decision rules** `GRM-01`–`GRM-10`) |
-| **`The_WNASE_-_The_Canonical_Logical_Data_Schema._Version_0.1_21.12.pdf`** | Vector PDF | **Full Entity-Relationship (ER) diagram** mapping all 32 tables (`[CORE]`, `[OPS]`, `[LKP]`), cross-domain cardinalities, and constraint notes on a single architectural sheet. |
+| **`The WNASE - The Canonical Logical Data Model. Version 0.1 (21.12.2026).xlsx`** | Excel (`.xlsx`) | **4-sheet canonical specification:**<br>1. `The List of Tables in the Data Model & Schema` (**32 tables**)<br>2. `The Data Model` (**168 attributes**, PK/FK/XOR/Self-FK rules & DDL notes)<br>3. `The Directories and Enumerators` (**22 lookup directories**, **90 enum codes**)<br>4. `The Gateway Release Matrix` (**10 deterministic decision rules** `GRM-01`–`GRM-10`) |
+| **`The WNASE - The Canonical Logical Data Schema. Version 0.1 (21.12.2026).pdf`** | Vector PDF | **Full Entity-Relationship (ER) diagram** mapping all 32 tables (`[CORE]`, `[OPS]`, `[LKP]`), cross-domain cardinalities, and constraint notes on a single architectural sheet. |
 
 ---
 

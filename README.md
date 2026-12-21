@@ -1,6 +1,6 @@
 # WNASE — Canonical Logical Data Model & Specifications (`v0.1`)
 
-**Wild Nature Safeguard Engine (WNASE)** is an outcome-anchored verification and milestone-financing protocol for wild biodiversity conservation. It bridges multi-channel field telemetry (bioacoustics, camera traps, SMART ranger patrols, satellite EO) with independent ground-truthing audits, cryptographic indigenous/local guardian consent, and deterministic payment gateway disbursements.
+**Wildlife & Nature Abundance Stock Exchange (WNASE)** is an outcome-anchored verification and milestone-financing protocol for wild biodiversity conservation. It bridges multi-channel field telemetry (bioacoustics, camera traps, SMART ranger patrols, satellite EO) with independent ground-truthing audits, cryptographic indigenous/local guardian consent, and deterministic payment gateway disbursements.
 
 ---
 

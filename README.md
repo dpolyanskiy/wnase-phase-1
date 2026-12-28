@@ -8,7 +8,7 @@
 
 * **`The WNASE - The Canonical Logical Data Model. Version 0.1 (21.12.2026).xlsx`** – Complete 4-sheet logical data dictionary, lookup directories, and deterministic gateway release rules.
 * **`The WNASE - The Canonical Logical Data Schema. Version 0.1 (21.12.2026).pdf`** – Single-page Entity-Relationship (ER) diagram mapping all core entities, operational logs, and lookup tables.
-
+* **`The WNASE - The QMS Structure & Documents List. Version 0.1 (28.12.2026).xlsx`** — Overarching 12-domain Quality Management System (QMS) landscape highlighting the 7 essential Phase 1 Standard Operating Procedures (`SOP-01` through `SOP-07`) and their traceability to the data model.
 ---
 
 ## Discussion & Status

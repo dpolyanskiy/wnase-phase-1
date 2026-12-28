@@ -4,7 +4,7 @@
 
 ---
 
-## Current Artifacts (`Version 0.1 — 2026-12-21`)
+## Current Artifacts (`Version 0.1`)
 
 * **`The WNASE - The Canonical Logical Data Model. Version 0.1 (21.12.2026).xlsx`** – Complete 4-sheet logical data dictionary, lookup directories, and deterministic gateway release rules.
 * **`The WNASE - The Canonical Logical Data Schema. Version 0.1 (21.12.2026).pdf`** – Single-page Entity-Relationship (ER) diagram mapping all core entities, operational logs, and lookup tables.

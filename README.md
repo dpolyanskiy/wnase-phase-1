@@ -1,4 +1,4 @@
-# WNASE — Ultra-Lean Phase 1 Pilot Specifications (`v0.1`)
+# WNASE — Ultra-Lean Phase 1 Pilot Specifications
 
 **Wildlife & Nature Abundance Stock Exchange (WNASE)** anchors conservation funding directly to verified field outcomes - pairing transparent ecological impact with tangible rewards for contributors. This repository houses the open specification for an **ultra-lean Phase 1 MVP** – designed as a lightweight, non-custodial verification and milestone-escrow layer without heavy institutional or token-issuance overhead.
 
